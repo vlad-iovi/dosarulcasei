@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asigurarea de Viață — Protecția Venitului &amp; Simulator | Dosarul Casei</title>
+  <meta name="description" content="Vezi cum protejează o asigurare de viață bugetul familiei, ratele și planurile pe termen lung. Testează rapid autonomia financiară — fără CNP sau date sensibile." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://dosarulcasei.amvi.ro/polite/viata.html" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="ro_RO" />
+  <meta property="og:site_name" content="Dosarul Casei — AMVI Solution" />
+  <meta property="og:title" content="Asigurarea de Viață — Simulator de Expunere a Familiei" />
+  <meta property="og:description" content="Simulează autonomia familiei în fața unui șoc de venit și află ce tip de poliță de viață se potrivește." />
+  <meta property="og:url" content="https://dosarulcasei.amvi.ro/polite/viata.html" />
+
+  <link rel="icon" type="image/png" href="../assets/logo.png" />
+  <link rel="apple-touch-icon" href="../assets/logo.png" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="wrap header-inner">
+      <a href="../index.html#top" class="brand">
+        <img src="../assets/logo.png" alt="Dosarul Casei" class="brand-logo" />
+        <span>
+          <strong>Dosarul Casei</strong>
+          <small>AMVI Solution • dosarulcasei.amvi.ro</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Navigare principală">
+        <a href="../index.html#cum-functioneaza">Cum funcționează</a>
+        <a href="../index.html#ghid-asigurari">Tipuri de polițe</a>
+        <a href="sanatate.html">Asigurarea de sănătate</a>
+        <a href="../index.html#audit-card" class="nav-cta">Audit locuință</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Hero -->
+    <section class="hero">
+      <span class="eyebrow">Protecție adiacentă • Viață &amp; familie</span>
+      <h1>Ce se întâmplă cu ratele și bugetul familiei dacă venitul se oprește?</h1>
+      <p class="hero-lead">
+        O locuință bine asigurată protejează zidurile, dar familia are nevoie și de continuitate
+        financiară. Aici vezi diferența dintre protecția pe termen limitat, componenta de risc și
+        planurile de acumulare — fără CNP sau sume confidențiale.
+      </p>
+
+      <figure class="policy-media">
+        <img
+          src="../assets/slide-viata2.gif" style="height: 400px;"
+          alt="Familie discutând planificarea financiară și protecția pe termen lung"
+          loading="lazy"
+        />
+        <figcaption class="muted">
+          Ilustrație: o poliță de viață bine calibrată oferă timp și lichiditate familiei în momentele critice.
+        </figcaption>
+      </figure>
+
+      <p class="disclaimer">
+        <strong>Notă de transparență:</strong> Simulatorul este exclusiv educațional și orientativ. Nu colectăm CNP,
+        date de venit sau chestionare medicale; consimțământul GDPR formal, evaluarea riscului și emiterea
+        polițelor rămân în platforma Destine.
+      </p>
+    </section>
+
+    <!-- Prima interacțiune: Simulator risc viață / venit -->
+    <section class="card" data-risk-sim="life" aria-labelledby="sim-life-title">
+      <div class="result-head">
+        <div>
+          <span class="eyebrow">Interacțiune rapidă</span>
+          <h2 id="sim-life-title">Simulator de autonomie &amp; gap de protecție</h2>
+        </div>
+        <span id="sim-badge" class="badge b-warn">Gap: de calculat</span>
+      </div>
+
+      <p class="muted">
+        Estimează câte luni ar acoperi rezervele actuale cheltuielile fixe ale gospodăriei și compară cu reperul recomandat.
+      </p>
+
+      <div class="grid" style="margin-top:14px">
+        <label class="field">
+          <span>Rezerve lichide (luni de cheltuieli fixe): <strong id="l-months-val">6</strong> luni</span>
+          <input id="l-months" type="range" min="0" max="36" step="1" value="6" />
+        </label>
+
+        <label class="field">
+          <span>Orizontul principal de responsabilitate</span>
+          <select id="l-horizon">
+            <option value="short">1 – 5 ani (tranziție / proiecte)</option>
+            <option value="mid" selected>6 – 15 ani (educație copii / rate)</option>
+            <option value="long">15+ ani (ipotecă lungă / familie tânără)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="grid" style="margin-top:12px">
+        <label class="opt">
+          <input type="checkbox" id="l-loan" checked />
+          Există credit ipotecar / rată lunară importantă
+        </label>
+        <label class="opt">
+          <input type="checkbox" id="l-single-income" />
+          Venitul principal provine preponderent dintr-o singură sursă
+        </label>
+      </div>
+
+      <div class="verdict-box" style="margin-top:16px">
+        <p id="sim-text" style="margin:0"></p>
+      </div>
+
+      <h3>Ce ar trebui să acopere suma de protecție</h3>
+      <ul class="clean-list">
+        <li><strong>Obligații financiare:</strong> soldul unui credit ipotecar sau de nevoi personale, ca locuința să nu fie forțată la vânzare.</li>
+        <li><strong>Costuri curente de trai:</strong> utilități, transport, alimentație și cheltuieli școlare pe o perioadă de tranziție.</li>
+        <li><strong>Clauze complementare:</strong> invaliditate permanentă, boli grave sau accidente — acolo unde impactul financiar este adesea mai mare decât la un deces.</li>
+      </ul>
+    </section>
+
+    <!-- Tipuri de abordări -->
+    <section class="card">
+      <h2>Cum se diferențiază polițele de viață (orientativ)</h2>
+      <div class="table-wrap">
+        <table class="coverage-table">
+          <thead>
+            <tr>
+              <th>Categorie</th>
+              <th>Obiectiv principal</th>
+              <th>La ce să fii atent</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Protecție pură (pe termen)</td>
+              <td>Sumă mare la cost lunar mai mic, pe perioada creditului sau creșterii copiilor</td>
+              <td>Durata poliței, excluderile standard și opțiunea de prelungire.</td>
+            </tr>
+            <tr>
+              <td>Protecție + clauze de risc</td>
+              <td>Sprijin la invaliditate, accidente sau afecțiuni grave</td>
+              <td>Definițiile evenimentelor, perioadele de grație și franșizele.</td>
+            </tr>
+            <tr>
+              <td>Unit-linked / mixte (cu acumulare)</td>
+              <td>Combină protecția cu o componentă de economisire/investiție</td>
+              <td>Comisioanele, orizontul real de timp și lipsa garanției pe partea investită.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="row no-print">
+        <a href="../index.html#audit-card" class="btn btn-cta">Înapoi la Auditul Locuinței</a>
+        <a href="sanatate.html" class="btn btn-outline">Vezi și Asigurarea de sănătate</a>
+        <a href="facultativa.html" class="btn btn-outline">Compară cu Facultativa locuință</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="wrap footer-inner">
+      <span><strong>Dosarul Casei</strong> — AMVI Solution (dosarulcasei.amvi.ro)</span>
+      <span class="muted">Fără CNP • Estimare orientativă • Emitere &amp; GDPR formal în Destine</span>
+    </div>
+  </footer>
+
+  <script src="risk-sim.js"></script>
+  <script>
+    (() => {
+      const slider = document.getElementById("l-months");
+      const out = document.getElementById("l-months-val");
+      if (slider && out) {
+        const sync = () => { out.textContent = slider.value; };
+        slider.addEventListener("input", sync);
+        sync();
+      }
+    })();
+  </script>
+</body>
+</html>

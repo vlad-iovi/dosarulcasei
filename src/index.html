@@ -60,13 +60,15 @@
   }
   </script>
 
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header no-print">
     <div class="wrap header-inner">
       <a href="#top" class="brand">
-        <span class="brand-mark" aria-hidden="true">DC</span>
+        <img src="assets/logo.png" alt="Dosarul Casei" class="brand-logo" />
         <span>
           <strong>Dosarul Casei</strong>
           <small>AMVI Solution • dosarulcasei.amvi.ro</small>
@@ -81,23 +83,22 @@
     </div>
   </header>
 
-  <main id="top" class="wrap">
-    <!-- Hero -->
-    <section class="hero no-print" aria-label="Prezentare Dosarul Casei">
-      <div class="carousel" data-carousel>
-        <div class="carousel-viewport">
-          <div class="carousel-track" id="hero-track">
-            <!-- Slide 1: Locuință (existentul tău, păstrat ca slide principal) -->
-            <article class="slide hero-grid">
+  <section id="top" class="hero no-print" aria-label="Prezentare Dosarul Casei">
+    <div class="carousel" data-carousel>
+      <div class="carousel-viewport">
+        <div class="carousel-track" id="hero-track">
+          <!-- Slide 1: Locuință -->
+          <article class="slide banner-slide hero-banner-slide">
+            <img src="assets/slide-locuinta.jpg" alt="Locuință modernă și confortabilă protejată prin Dosarul Casei" />
+            <div class="banner-overlay banner-overlay-grid">
               <div>
-                <span class="eyebrow">Raport de expunere tip „CarVertical” pentru imobile</span>
+                <span class="eyebrow">Raport de expunere pentru imobile</span>
                 <h1>Află ce riscuri ascunde locuința ta înainte de primul incident.</h1>
                 <p class="hero-lead">
                   Audit pe 4 axe, estimare conținut (EUR), comparație PAD + Facultativă și checklist PDF.
                 </p>
                 <div class="row">
                   <a href="#audit-card" class="btn btn-cta">Începe auditul gratuit</a>
-                  <a href="polite/facultativa.html" class="btn btn-outline">PAD + Facultativă</a>
                 </div>
               </div>
               <aside class="hero-preview">
@@ -108,50 +109,52 @@
                   <li><span>RC vecini</span><b>80/100</b></li>
                 </ul>
               </aside>
-            </article>
+            </div>
+          </article>
 
-            <!-- Slide 2: Incidente reale -->
-            <article class="slide banner-slide">
-              <img src="assets/slide-incidente.jpeg" alt="Infiltrații și avarii la instalații într-o locuință" loading="lazy" />
-              <div class="banner-overlay">
-                <span class="eyebrow">Scenarii reale</span>
-                <h2>Țeavă spartă, vecini inundați sau supratensiune?</h2>
-                <p>Vezi ce se întâmplă în primele 30 de minute și ce clauze lipsesc de obicei din polița de bază.</p>
-                <div class="row">
-                  <a href="polite/raspundere-civila.html" class="btn btn-cta">Testează riscul RC &amp; vecini</a>
-                  <a href="#audit-card" class="btn btn-outline">Deschide auditul</a>
-                </div>
+          <!-- Slide 2: Incidente reale -->
+          <article class="slide banner-slide">
+            <img src="assets/slide-incidente.jpeg" alt="Infiltrații și avarii la instalații într-o locuință" loading="lazy" />
+            <div class="banner-overlay">
+              <span class="eyebrow">Scenarii reale</span>
+              <h2>Țeavă spartă, vecini inundați sau supratensiune?</h2>
+              <p>Vezi ce se întâmplă în primele 30 de minute și ce clauze lipsesc de obicei din polița de bază.</p>
+              <div class="row">
+                <a href="polite/raspundere-civila.html" class="btn btn-cta">Testează riscul RC &amp; vecini</a>
+                <a href="#audit-card" class="btn btn-outline">Deschide auditul</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <!-- Slide 3: Sănătate -->
-            <article class="slide banner-slide">
-              <img src="assets/slide-sanatate.jpeg" alt="Consultație medicală și protecție de sănătate" loading="lazy" />
-              <div class="banner-overlay">
-                <span class="eyebrow">Protecție adiacentă • Sănătate</span>
-                <h2>Cât te-ar costa o urgență sau o spitalizare neacoperită?</h2>
-                <p>Interacționează cu un calculator rapid de expunere medicală și află cum completează sistemul de bază.</p>
-                <div class="row">
-                  <a href="polite/sanatate.html" class="btn btn-cta">Simulează riscul de sănătate</a>
-                </div>
+          <!-- Slide 3: Sănătate -->
+          <article class="slide banner-slide">
+            <img src="assets/slide-sanatate.jpeg" alt="Consultație medicală și protecție de sănătate" loading="lazy" />
+            <div class="banner-overlay">
+              <span class="eyebrow">Protecție adiacentă • Sănătate</span>
+              <h2>Cât te-ar costa o urgență sau o spitalizare neacoperită?</h2>
+              <p>Interacționează cu un calculator rapid de expunere medicală și află cum completează sistemul de bază.</p>
+              <div class="row">
+                <a href="polite/sanatate.html" class="btn btn-cta">Simulează riscul de sănătate</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <!-- Slide 4: Viață -->
-            <article class="slide banner-slide">
-              <img src="assets/slide-viata.jpeg" alt="Familie protejată pe termen lung" loading="lazy" />
-              <div class="banner-overlay">
-                <span class="eyebrow">Protecție adiacentă • Viață</span>
-                <h2>Ce se întâmplă cu ratele și bugetul familiei dacă venitul se oprește?</h2>
-                <p>Verifică rapid acoperirea pe câțiva ani (credit/ipotecă, copii, cheltuieli fixe) fără formulare intruzive.</p>
-                <div class="row">
-                  <a href="polite/viata.html" class="btn btn-cta">Simulează riscul de viață</a>
-                </div>
+          <!-- Slide 4: Viață -->
+          <article class="slide banner-slide">
+            <img src="assets/slide-viata.jpeg" alt="Familie protejată pe termen lung" loading="lazy" />
+            <div class="banner-overlay">
+              <span class="eyebrow">Protecție adiacentă • Viață</span>
+              <h2>Ce se întâmplă cu ratele și bugetul familiei dacă venitul se oprește?</h2>
+              <p>Verifică rapid acoperirea pe câțiva ani (credit/ipotecă, copii, cheltuieli fixe) fără formulare intruzive.</p>
+              <div class="row">
+                <a href="polite/viata.html" class="btn btn-cta">Simulează riscul de viață</a>
               </div>
-            </article>
-          </div>
+            </div>
+          </article>
         </div>
+      </div>
 
+      <div class="hero-meta-wrap">
         <div class="carousel-controls">
           <button type="button" class="carousel-btn" id="prev-slide" aria-label="Slide anterior">‹</button>
           <div class="carousel-dots" role="tablist" aria-label="Selectează slide">
@@ -162,12 +165,15 @@
           </div>
           <button type="button" class="carousel-btn" id="next-slide" aria-label="Slide următor">›</button>
         </div>
-      </div>
 
-      <p class="disclaimer">
-        <strong>Notă de transparență:</strong> Simulările sunt exclusiv orientative (fără CNP sau date medicale/financiare sensibile aici). Consimțământul GDPR formal și emiterea polițelor rămân în platforma Destine.
-      </p>
-    </section>
+        <p class="disclaimer">
+          <strong>Notă de transparență:</strong> Simulările sunt exclusiv orientative (fără CNP sau date medicale/financiare sensibile aici). Consimțământul GDPR formal și emiterea polițelor vor fi generate daca alegi sa accesezi polița.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
 
     <!-- Cum funcționează -->
     <section id="cum-functioneaza" class="section-block no-print">
@@ -220,13 +226,6 @@
           <h3>Răspundere Civilă (RC)</h3>
           <p class="muted">Protecție pentru daune produse vecinilor (infiltrații, avarii) la bloc sau chirii.</p>
           <a class="card-link" href="polite/raspundere-civila.html">Vezi Răspunderea Civilă →</a>
-        </article>
-
-        <article class="value-card">
-          <span class="mini-tag">Instalații &amp; valori</span>
-          <h3>Fotovoltaice &amp; Bunuri Speciale</h3>
-          <p class="muted">Detalii despre panouri, centrale, supratensiuni, anexe și obiecte de valoare.</p>
-          <a class="card-link" href="polite/dotari-speciale.html">Vezi clauzele speciale →</a>
         </article>
       </div>
     </section>
@@ -565,7 +564,7 @@
 
       <form id="lead-form" class="hidden no-print lead-box">
         <h3>Predare estimare (fără CNP în acest pas)</h3>
-        <p class="muted">Primești o estimare orientativă pe baza rezultatului de mai sus. Consimțământul formal de intermediere se confirmă ulterior în fluxul oficial Destine.</p>
+        <p class="muted">Primești o estimare orientativă pe baza rezultatului de mai sus. Consimțământul formal de intermediere se confirmă ulterior în fluxul de emitere a poliței.</p>
         <div class="grid">
           <input id="nume" type="text" placeholder="Nume și prenume" required />
           <input id="contact" type="text" placeholder="Email sau telefon / WhatsApp" required />
@@ -606,7 +605,7 @@
   <footer class="site-footer no-print">
     <div class="wrap footer-inner">
       <span><strong>Dosarul Casei</strong> — AMVI Solution (dosarulcasei.amvi.ro)</span>
-      <span class="muted">Fără stocare CNP • Estimare orientativă • Consimțământ formal și emitere în Destine</span>
+      <span class="muted">Fără stocare CNP • Estimare orientativă</span>
     </div>
   </footer>
 

@@ -295,11 +295,14 @@ function getEquipmentTotalEur() {
 }
 
 (() => {
+  const carousel = document.querySelector("[data-carousel]");
   const track = document.getElementById("hero-track");
-  if (!track) return;
+  if (!carousel || !track) return;
   const slides = track.children.length;
   const dots = [...document.querySelectorAll(".carousel-dots .dot")];
   let idx = 0;
+  let timer = null;
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function goTo(next) {
     idx = (next + slides) % slides;
@@ -307,7 +310,44 @@ function getEquipmentTotalEur() {
     dots.forEach((d, i) => d.classList.toggle("is-active", i === idx));
   }
 
-  document.getElementById("prev-slide")?.addEventListener("click", () => goTo(idx - 1));
-  document.getElementById("next-slide")?.addEventListener("click", () => goTo(idx + 1));
-  dots.forEach((d) => d.addEventListener("click", () => goTo(Number(d.dataset.slide))));
+  function stopAuto() {
+    if (timer) {
+      clearInterval(timer);
+      timer = null;
+    }
+  }
+
+  function startAuto() {
+    if (reduceMotion || timer) return;
+    timer = setInterval(() => {
+      if (!document.hidden) goTo(idx + 1);
+    }, 5500);
+  }
+
+  function resetAuto() {
+    stopAuto();
+    startAuto();
+  }
+
+  document.getElementById("prev-slide")?.addEventListener("click", () => {
+    goTo(idx - 1);
+    resetAuto();
+  });
+  document.getElementById("next-slide")?.addEventListener("click", () => {
+    goTo(idx + 1);
+    resetAuto();
+  });
+  dots.forEach((d) =>
+    d.addEventListener("click", () => {
+      goTo(Number(d.dataset.slide));
+      resetAuto();
+    })
+  );
+
+  carousel.addEventListener("mouseenter", stopAuto);
+  carousel.addEventListener("mouseleave", startAuto);
+  carousel.addEventListener("focusin", stopAuto);
+  carousel.addEventListener("focusout", startAuto);
+
+  startAuto();
 })();
