@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asigurarea de Sănătate — Riscuri, Limite &amp; Simulator | Dosarul Casei</title>
+  <meta name="description" content="Descoperă ce acoperă o asigurare de sănătate față de sistemul public, unde apar costurile neprevăzute și testează rapid expunerea ta — fără CNP sau date medicale." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://dosarulcasei.amvi.ro/polite/sanatate.html" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="ro_RO" />
+  <meta property="og:site_name" content="Dosarul Casei — AMVI Solution" />
+  <meta property="og:title" content="Asigurarea de Sănătate — Simulator de Expunere" />
+  <meta property="og:description" content="Interacționează cu riscurile medicale neacoperite și vezi ce clauze contează la o poliță de sănătate." />
+  <meta property="og:url" content="https://dosarulcasei.amvi.ro/polite/sanatate.html" />
+
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="wrap header-inner">
+      <a href="../index.html#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">DC</span>
+        <span>
+          <strong>Dosarul Casei</strong>
+          <small>AMVI Solution • dosarulcasei.amvi.ro</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Navigare principală">
+        <a href="../index.html#cum-functioneaza">Cum funcționează</a>
+        <a href="../index.html#ghid-asigurari">Tipuri de polițe</a>
+        <a href="viata.html">Asigurarea de viață</a>
+        <a href="../index.html#audit-card" class="nav-cta">Audit locuință</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Hero -->
+    <section class="hero">
+      <span class="eyebrow">Protecție adiacentă • Sănătate</span>
+      <h1>Ce riscuri medicale te pot prinde descoperit?</h1>
+      <p class="hero-lead">
+        Sistemul public de sănătate oferă baza, însă în situații acute, investigații rapide sau
+        spitalizare privată apar diferențe de timp, coplăți și deplasări. Aici vezi unde se
+        întâlnesc golurile și le testezi interactiv — fără CNP sau istoric medical.
+      </p>
+
+      <figure class="policy-media">
+        <img
+          src="../assets/slide-sanatate.webp"
+          alt="Consultație medicală și planificare de protecție de sănătate pentru familie"
+          loading="lazy"
+        />
+        <figcaption class="muted">
+          Ilustrație: o poliță de sănătate nu înlocuiește prevenția, ci reduce șocul financiar la evenimente neprevăzute.
+        </figcaption>
+      </figure>
+
+      <p class="disclaimer">
+        <strong>Notă de transparență:</strong> Simulatorul este exclusiv educațional și orientativ. Nu colectăm CNP,
+        diagnostice sau acte medicale; consimțământul GDPR formal, evaluarea eligibilității și emiterea polițelor
+        rămân în platforma Destine.
+      </p>
+    </section>
+
+    <!-- Prima interacțiune: Simulator risc sănătate -->
+    <section class="card" data-risk-sim="health" aria-labelledby="sim-health-title">
+      <div class="result-head">
+        <div>
+          <span class="eyebrow">Interacțiune rapidă</span>
+          <h2 id="sim-health-title">Simulator de expunere la costuri medicale</h2>
+        </div>
+        <span id="sim-badge" class="badge b-warn">Expunere: de calculat</span>
+      </div>
+
+      <p class="muted">
+        Ajustează contextul tău curent pentru a vedea unde apar cel mai des diferențele de acoperire.
+      </p>
+
+      <div class="grid" style="margin-top:14px">
+        <label class="field">
+          <span>Acoperirea ta actuală</span>
+          <select id="h-cover">
+            <option value="public" selected>Doar sistem public (CNAS)</option>
+            <option value="abonament">Abonament clinică (ambulatoriu / analize)</option>
+            <option value="polita_privata">Poliță privată (spitalizare / intervenții)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Persoane vizate în gândire</span>
+          <select id="h-dependents">
+            <option value="solo">Doar eu</option>
+            <option value="couple">Cuplu</option>
+            <option value="family" selected>Familie cu copii</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="grid" style="margin-top:12px">
+        <label class="opt">
+          <input type="checkbox" id="h-travel" checked />
+          Călătorii frecvente în afara țării / city-break
+        </label>
+        <label class="opt">
+          <input type="checkbox" id="h-sport" />
+          Sport activ / activități cu risc de traumatisme
+        </label>
+      </div>
+
+      <div class="verdict-box" style="margin-top:16px">
+        <p id="sim-text" style="margin:0"></p>
+      </div>
+
+      <h3>Scenarii concrete unde simți diferența</h3>
+      <ul class="clean-list">
+        <li><strong>Investigații &amp; imagistică urgentă:</strong> RMN/CT sau consultații de specialitate în regim rapid, fără luni de așteptare.</li>
+        <li><strong>Spitalizare &amp; intervenții:</strong> rezervă, onorarii, consumabile și recuperare post-operatorie (în funcție de pachet și franșiză).</li>
+        <li><strong>Urgențe în deplasare:</strong> asistență medicală și repatriere — atenție la diferența dintre o poliță de călătorie punctuală și o acoperire extinsă.</li>
+      </ul>
+    </section>
+
+    <!-- Ce acoperă vs. ce trebuie verificat -->
+    <section class="card">
+      <h2>Ce verifici la o asigurare de sănătate (orientativ)</h2>
+      <div class="table-wrap">
+        <table class="coverage-table">
+          <thead>
+            <tr>
+              <th>Componentă</th>
+              <th>Rolul ei</th>
+              <th>La ce să fii atent</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ambulatoriu &amp; analize</td>
+              <td>Prevenție și diagnostic rapid</td>
+              <td>Plafon anual, rețea de clinici și eventuale coplăți.</td>
+            </tr>
+            <tr>
+              <td>Spitalizare &amp; chirurgie</td>
+              <td>Protecție la evenimente majore</td>
+              <td>Perioade de așteptare, excluderi și limite pe tip de intervenție.</td>
+            </tr>
+            <tr>
+              <td>Afecțiuni preexistente</td>
+              <td>Claritate contractuală</td>
+              <td>Condițiile de declarare și eventualele sub-limite sau excluderi.</td>
+            </tr>
+            <tr>
+              <td>Teritorialitate</td>
+              <td>România vs. străinătate</td>
+              <td>Dacă acoperă doar urgențele sau și tratamente programate.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="row no-print">
+        <a href="../index.html#audit-card" class="btn btn-cta">Înapoi la Auditul Locuinței</a>
+        <a href="viata.html" class="btn btn-outline">Vezi și Asigurarea de viață →</a>
+        <a href="facultativa.html" class="btn btn-outline">Compară cu Facultativa locuință</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="wrap footer-inner">
+      <span><strong>Dosarul Casei</strong> — AMVI Solution (dosarulcasei.amvi.ro)</span>
+      <span class="muted">Fără CNP • Estimare orientativă • Emitere &amp; GDPR formal în Destine</span>
+    </div>
+  </footer>
+
+  <script src="risk-sim.js"></script>
+</body>
+</html>

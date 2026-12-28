@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dosarul Casei — Raport de Risc, Conținut &amp; Acoperire Locuință | AMVI Solution</title>
+  <meta name="description" content="Verifică expunerea locuinței tale ca un raport tehnic: scor de risc pe 4 axe, estimare conținut (EUR), comparație PAD vs. facultativă, checklist PDF și ghid de incident." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://dosarulcasei.amvi.ro/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ro_RO" />
+  <meta property="og:site_name" content="Dosarul Casei — AMVI Solution" />
+  <meta property="og:title" content="Dosarul Casei — Raport de Risc &amp; Acoperire pentru Locuință" />
+  <meta property="og:description" content="Audit pe 4 dimensiuni, estimare conținut, comparație PAD vs. facultativă și raport PDF printabil." />
+  <meta property="og:url" content="https://dosarulcasei.amvi.ro/" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Dosarul Casei",
+        "url": "https://dosarulcasei.amvi.ro/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "ro-RO",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "provider": {
+          "@type": "Organization",
+          "name": "AMVI Solution",
+          "url": "https://amvi.ro"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Acoperă PAD-ul daunele produse vecinilor la o inundație?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nu. Polița obligatorie PAD vizează strict riscurile catastrofice (cutremur, alunecări de teren, inundații naturale) în limitele legale, nu răspunderea civilă față de vecini sau avariile accidentale la instalații."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "De ce contează valoarea conținutului separat de suprafață?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O locuință poate avea clădirea asigurată, dar mobilierul, electronicele, centrala sau panourile fotovoltaice pot fi subasigurate dacă nu sunt estimate realist."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">DC</span>
+        <span>
+          <strong>Dosarul Casei</strong>
+          <small>AMVI Solution • dosarulcasei.amvi.ro</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Navigare principală">
+        <a href="#cum-functioneaza">Cum funcționează</a>
+        <a href="#ghid-asigurari">PAD vs. Facultativă</a>
+        <a href="#faq">Întrebări</a>
+        <a href="#audit-card" class="nav-cta">Începe auditul</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- Hero -->
+    <section class="hero no-print" aria-label="Prezentare Dosarul Casei">
+      <div class="carousel" data-carousel>
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="hero-track">
+            <!-- Slide 1: Locuință (existentul tău, păstrat ca slide principal) -->
+            <article class="slide hero-grid">
+              <div>
+                <span class="eyebrow">Raport de expunere tip „CarVertical” pentru imobile</span>
+                <h1>Află ce riscuri ascunde locuința ta înainte de primul incident.</h1>
+                <p class="hero-lead">
+                  Audit pe 4 axe, estimare conținut (EUR), comparație PAD + Facultativă și checklist PDF.
+                </p>
+                <div class="row">
+                  <a href="#audit-card" class="btn btn-cta">Începe auditul gratuit</a>
+                  <a href="polite/facultativa.html" class="btn btn-outline">PAD + Facultativă</a>
+                </div>
+              </div>
+              <aside class="hero-preview">
+                <div class="preview-top"><span>Exemplu raport</span><span class="pill-gold">4-Axis Risk</span></div>
+                <div class="preview-score"><strong>68 / 100</strong><span>Expunere vecini &amp; conținut</span></div>
+                <ul class="preview-list">
+                  <li><span>PAD + Facultativă</span><b>Gap check</b></li>
+                  <li><span>RC vecini</span><b>80/100</b></li>
+                </ul>
+              </aside>
+            </article>
+
+            <!-- Slide 2: Incidente reale -->
+            <article class="slide banner-slide">
+              <img src="assets/slide-incidente.jpeg" alt="Infiltrații și avarii la instalații într-o locuință" loading="lazy" />
+              <div class="banner-overlay">
+                <span class="eyebrow">Scenarii reale</span>
+                <h2>Țeavă spartă, vecini inundați sau supratensiune?</h2>
+                <p>Vezi ce se întâmplă în primele 30 de minute și ce clauze lipsesc de obicei din polița de bază.</p>
+                <div class="row">
+                  <a href="polite/raspundere-civila.html" class="btn btn-cta">Testează riscul RC &amp; vecini</a>
+                  <a href="#audit-card" class="btn btn-outline">Deschide auditul</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 3: Sănătate -->
+            <article class="slide banner-slide">
+              <img src="assets/slide-sanatate.jpeg" alt="Consultație medicală și protecție de sănătate" loading="lazy" />
+              <div class="banner-overlay">
+                <span class="eyebrow">Protecție adiacentă • Sănătate</span>
+                <h2>Cât te-ar costa o urgență sau o spitalizare neacoperită?</h2>
+                <p>Interacționează cu un calculator rapid de expunere medicală și află cum completează sistemul de bază.</p>
+                <div class="row">
+                  <a href="polite/sanatate.html" class="btn btn-cta">Simulează riscul de sănătate</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 4: Viață -->
+            <article class="slide banner-slide">
+              <img src="assets/slide-viata.jpeg" alt="Familie protejată pe termen lung" loading="lazy" />
+              <div class="banner-overlay">
+                <span class="eyebrow">Protecție adiacentă • Viață</span>
+                <h2>Ce se întâmplă cu ratele și bugetul familiei dacă venitul se oprește?</h2>
+                <p>Verifică rapid acoperirea pe câțiva ani (credit/ipotecă, copii, cheltuieli fixe) fără formulare intruzive.</p>
+                <div class="row">
+                  <a href="polite/viata.html" class="btn btn-cta">Simulează riscul de viață</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-controls">
+          <button type="button" class="carousel-btn" id="prev-slide" aria-label="Slide anterior">‹</button>
+          <div class="carousel-dots" role="tablist" aria-label="Selectează slide">
+            <button type="button" class="dot is-active" data-slide="0" aria-label="Slide 1: Locuință"></button>
+            <button type="button" class="dot" data-slide="1" aria-label="Slide 2: Incidente"></button>
+            <button type="button" class="dot" data-slide="2" aria-label="Slide 3: Sănătate"></button>
+            <button type="button" class="dot" data-slide="3" aria-label="Slide 4: Viață"></button>
+          </div>
+          <button type="button" class="carousel-btn" id="next-slide" aria-label="Slide următor">›</button>
+        </div>
+      </div>
+
+      <p class="disclaimer">
+        <strong>Notă de transparență:</strong> Simulările sunt exclusiv orientative (fără CNP sau date medicale/financiare sensibile aici). Consimțământul GDPR formal și emiterea polițelor rămân în platforma Destine.
+      </p>
+    </section>
+
+    <!-- Cum funcționează -->
+    <section id="cum-functioneaza" class="section-block no-print">
+      <div class="section-head">
+        <h2>Cum funcționează</h2>
+        <p class="muted">Trei pași simpli, direct în browser, înainte să vorbești cu un consultant.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-num">1</span>
+          <h3>Configurezi profilul</h3>
+          <p class="muted">Alegi tipul locuinței, regimul de utilizare, suprafața și dotările principale.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">2</span>
+          <h3>Vezi scorul pe 4 axe</h3>
+          <p class="muted">Primești instant scorul global, diagnosticul pe categorii, valoarea conținutului și gap-urile.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">3</span>
+          <h3>Salvezi PDF sau ceri ofertă</h3>
+          <p class="muted">Printezi / salvezi dosarul ca PDF ori lași opțional un contact pentru estimare orientativă.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Educație: PAD vs. Facultativă vs. RC -->
+    <section id="ghid-asigurari" class="section-block no-print">
+      <div class="section-head">
+        <h2>Cum se completează asigurările de locuință</h2>
+        <p class="muted">Mulți proprietari confundă polița obligatorie cu protecția completă a imobilului și a bunurilor.</p>
+      </div>
+      <div class="value-grid">
+        <article class="value-card">
+          <span class="mini-tag">Baza legală</span>
+          <h3>PAD (Obligatorie)</h3>
+          <p class="muted">Acoperă strict riscurile catastrofice prevăzute de lege în plafoane fixe.</p>
+          <a class="card-link" href="polite/pad.html">Vezi ce acoperă PAD →</a>
+        </article>
+
+        <article class="value-card">
+          <span class="mini-tag">Protecție extinsă</span>
+          <h3>Facultativă (Clădire + Conținut)</h3>
+          <p class="muted">Completează PAD-ul cu incendiu, explozie, furt, fenomene meteo și clauze dedicate.</p>
+          <a class="card-link" href="polite/facultativa.html">Vezi polița facultativă →</a>
+        </article>
+
+        <article class="value-card">
+          <span class="mini-tag">Relația cu terții</span>
+          <h3>Răspundere Civilă (RC)</h3>
+          <p class="muted">Protecție pentru daune produse vecinilor (infiltrații, avarii) la bloc sau chirii.</p>
+          <a class="card-link" href="polite/raspundere-civila.html">Vezi Răspunderea Civilă →</a>
+        </article>
+
+        <article class="value-card">
+          <span class="mini-tag">Instalații &amp; valori</span>
+          <h3>Fotovoltaice &amp; Bunuri Speciale</h3>
+          <p class="muted">Detalii despre panouri, centrale, supratensiuni, anexe și obiecte de valoare.</p>
+          <a class="card-link" href="polite/dotari-speciale.html">Vezi clauzele speciale →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Audit interactiv -->
+    <section id="audit-card" class="card no-print">
+      <div class="card-header">
+        <h2>Audit tehnic al locuinței</h2>
+        <p class="muted">Completează datele tehnice, sumele asigurate și nivelul de echipare pentru raportul detaliat.</p>
+      </div>
+
+      <form id="audit-form">
+        <!-- 1. Profil tehnic & structură -->
+        <fieldset class="form-step">
+          <legend>1. Profil tehnic, structură &amp; amplasament</legend>
+          <div class="grid">
+            <label class="field">
+              <span>Tip locuință</span>
+              <select id="tip">
+                <option value="apartament">Apartament</option>
+                <option value="casa">Casă</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Regim utilizare</span>
+              <select id="regim">
+                <option value="locuit">Locuiesc aici</option>
+                <option value="chirie">Închiriez (termen lung)</option>
+                <option value="sezonier">Regim hotelier / sezonier</option>
+                <option value="renovare">În renovare</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>An construcție</span>
+              <select id="an">
+                <option value="vechi">Înainte de 1978</option>
+                <option value="mediu" selected>1978 – 1999</option>
+                <option value="nou">2000 – 2015</option>
+                <option value="foarte_nou">După 2015</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Tip structură</span>
+              <select id="structura">
+                <option value="beton_cadre">Beton armat / cadre</option>
+                <option value="zidarie_portanta">Zidărie portantă (cărămidă / BCA)</option>
+                <option value="lemn_sip">Structură lemn / panouri SIP</option>
+                <option value="metal">Structură metalică</option>
+                <option value="mixt">Mixtă / neclară</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Număr etaje</span>
+              <select id="etaje">
+                <option value="parter">Parter (P)</option>
+                <option value="p1" selected>P + 1</option>
+                <option value="p2">P + 2</option>
+                <option value="bloc_mic">Bloc mic (≤ 4 etaje)</option>
+                <option value="bloc_inalt">Bloc înalt (&gt; 4 etaje)</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Mediu</span>
+              <select id="mediu">
+                <option value="urban" selected>Urban</option>
+                <option value="rural">Rural</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Risc seismic ( încadrare / percepție )</span>
+              <select id="seismic">
+                <option value="nu" selected>Nu / Fără încadrare cunoscută</option>
+                <option value="da">Da (RsI / RsII / zonă expusă)</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="range-wrap">
+            <div class="range-head">
+              <label for="mp">Suprafață utilă</label>
+              <div class="mp-sync">
+                <span class="range-pill"><strong id="mp-val">65</strong> mp</span>
+                <input id="mp-text" type="number" min="15" max="1500" step="1" value="65" aria-label="Suprafață utilă în metri pătrați" />
+              </div>
+            </div>
+            <input id="mp" type="range" min="15" max="400" value="65" />
+            <div class="range-scale muted">
+              <span>15 mp</span><span>200 mp</span><span>400+ mp</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- 2. Sume asigurate -->
+        <fieldset class="form-step">
+          <legend>2. Sume asigurate (orientative)</legend>
+          <div class="grid">
+            <label class="field">
+              <span>Monedă sumă asigurată</span>
+              <select id="moneda">
+                <option value="EUR" selected>EUR (€)</option>
+                <option value="RON">RON (lei)</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span class="label-with-tip">
+                Suma locuință
+                <button type="button" class="info-btn" data-tip="Acoperă structura principală a clădirii/apartamentului (pereți, planșee, acoperiș) la valoarea de reconstrucție, distinct de PAD." aria-label="Info Suma locuință">i</button>
+              </span>
+              <input id="suma-locuinta" type="number" min="0" step="1000" placeholder="ex. 120000" />
+            </label>
+
+            <label class="field">
+              <span class="label-with-tip">
+                Valoare anexe
+                <button type="button" class="info-btn" data-tip="Garaje, magazii, pivnițe, foișoare sau construcții secundare — adesea necesită menționare separată în poliță." aria-label="Info Valoare anexe">i</button>
+              </span>
+              <input id="val-anexe" type="number" min="0" step="500" placeholder="ex. 10000" />
+            </label>
+
+            <label class="field">
+              <span class="label-with-tip">
+                Împrejmuiri
+                <button type="button" class="info-btn" data-tip="Garduri, ziduri de sprijin, porți și automatizări. Pot fi incluse în clauze de extindere sau limitate la un procent." aria-label="Info Împrejmuiri">i</button>
+              </span>
+              <input id="val-imprejmuiri" type="number" min="0" step="500" placeholder="ex. 8000" />
+            </label>
+
+            <label class="field">
+              <span class="label-with-tip">
+                Piscină
+                <button type="button" class="info-btn" data-tip="Bazinul și echipamentele aferente; la multe asigurătoare se protejează prin clauze dedicate sau sublimite." aria-label="Info Piscină">i</button>
+              </span>
+              <input id="val-piscina" type="number" min="0" step="1000" placeholder="ex. 15000" />
+            </label>
+
+            <label class="field">
+              <span class="label-with-tip">
+                Amenajări grădini &amp; curți
+                <button type="button" class="info-btn" data-tip="Pavaje, alei, sisteme de irigații, iluminat exterior sau vegetație decorativă — verifică plafonul pe eveniment." aria-label="Info Amenajări grădini și curți">i</button>
+              </span>
+              <input id="val-amenajari" type="number" min="0" step="500" placeholder="ex. 7000" />
+            </label>
+
+            <label class="field">
+              <span class="label-with-tip">
+                Fotovoltaice
+                <button type="button" class="info-btn" data-tip="Panouri, invertoare și baterii: necesită acoperire pentru fenomene electrice/supratensiune și, unde e cazul, furt." aria-label="Info Fotovoltaice">i</button>
+              </span>
+              <input id="val-foto" type="number" min="0" step="1000" placeholder="ex. 8000" />
+            </label>
+
+            <label class="field">
+              <span class="label-with-tip">
+                Alte bunuri / extinderi
+                <button type="button" class="info-btn" data-tip="Terase bioclimatice, copertine, generatoare sau alte elemente speciale care nu intră în suma de bază." aria-label="Info Alte bunuri">i</button>
+              </span>
+              <input id="val-altele" type="number" min="0" step="500" placeholder="ex. 5000" />
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- 3. Dotări, protecție & nivel echipare (fără secțiunea veche Nivel echipare) -->
+        <fieldset class="form-step">
+          <legend>3. Dotări, protecție &amp; echipare</legend>
+          <div class="grid">
+            <label class="opt"><input type="checkbox" id="centrala" checked /> Centrală proprie</label>
+            <label class="opt"><input type="checkbox" id="panouri" /> Panouri fotovoltaice</label>
+            <label class="opt"><input type="checkbox" id="vecini" checked /> Vecini lipiți / dedesubt</label>
+            <label class="opt"><input type="checkbox" id="senzori" /> Senzori apă / gaz</label>
+            <label class="opt"><input type="checkbox" id="alarma" /> Alarmă / camere</label>
+            <label class="opt"><input type="checkbox" id="ferestre" /> Ferestre &amp; tâmplărie</label>
+          </div>
+
+          <div class="grid" style="margin-top:14px">
+            <label class="field">
+              <span class="label-with-tip">
+                Mobilier
+                <button type="button" class="info-btn" data-tip="Acoperit prin asigurarea de conținut (bunuri mobile) la incendiu, furt prin efracție sau daune de apă, în limita sub-plafonului." aria-label="Info Mobilier">i</button>
+              </span>
+              <select id="eq-mobilier">
+                <option value="low">Până la 10.000 € (bază)</option>
+                <option value="mid" selected>10.000 – 25.000 € (standard)</option>
+                <option value="high">25.000 – 50.000 € (peste medie)</option>
+                <option value="vhigh">Peste 50.000 € (pe comandă)</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span class="label-with-tip">
+                Electrocasnice
+                <button type="button" class="info-btn" data-tip="Protejate pe conținut la incendiu/furt; pentru avarii interne sau supratensiuni ai nevoie de clauze dedicate." aria-label="Info Electrocasnice">i</button>
+              </span>
+              <select id="eq-electro">
+                <option value="low">Până la 5.000 €</option>
+                <option value="mid" selected>5.000 – 12.000 €</option>
+                <option value="high">12.000 – 25.000 €</option>
+                <option value="vhigh">Peste 25.000 € (încorporate)</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span class="label-with-tip">
+                Obiecte de valoare / artă
+                <button type="button" class="info-btn" data-tip="Bijuterii, ceasuri, artă, colecții: de obicei au sublimite stricte și cer seif sau evaluare/listă separată." aria-label="Info Obiecte de valoare">i</button>
+              </span>
+              <select id="eq-valoare">
+                <option value="none" selected>Fără / nesemnificativ</option>
+                <option value="low">Până la 3.000 €</option>
+                <option value="mid">3.000 – 10.000 €</option>
+                <option value="high">Peste 10.000 €</option>
+              </select>
+            </label>
+          </div>
+
+          <!-- Ultima linie: Valoare totală nivel echipare -->
+          <div class="field" style="margin-top:14px">
+            <span class="label-with-tip">
+              Valoare totală nivel echipare
+              <button type="button" class="info-btn" data-tip="Sinteză orientativă a bunurilor mobile/echipărilor; ajută la verificarea subasigurării față de sumele din poliță." aria-label="Info Valoare totală nivel echipare">i</button>
+            </span>
+            <select id="valoare-totala-echipare">
+              <option value="auto" selected>Calcul automat din selecțiile de mai sus</option>
+              <option value="sub_15k">Sub 15.000 € (orientativ)</option>
+              <option value="15_35k">15.000 – 35.000 € (orientativ)</option>
+              <option value="35_75k">35.000 – 75.000 € (orientativ)</option>
+              <option value="peste_75k">Peste 75.000 € (orientativ)</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <!-- 4. Poliță existentă -->
+        <fieldset class="form-step">
+          <legend>4. Poliță existentă</legend>
+          <select id="polita" aria-label="Poliță existentă">
+            <option value="pad">Doar PAD</option>
+            <option value="mixt">PAD + Facultativă</option>
+            <option value="nimic">Nu am / Nu știu</option>
+          </select>
+        </fieldset>
+
+        <div class="row">
+          <button type="submit" class="btn-primary">Generează Raportul Dosarul Casei</button>
+        </div>
+      </form>
+
+      <!-- Popover / tooltip flotant controlat din JS -->
+      <div id="tip-popover" class="tip-popover hidden" role="tooltip"></div>
+    </section>
+
+    <!-- Raport detaliat -->
+    <section id="result" class="card hidden" aria-live="polite">
+      <div class="print-only print-header">
+        <div>
+          <strong>DOSARUL CASEI — RAPORT DE EXPUNERE</strong>
+          <div>AMVI Solution • dosarulcasei.amvi.ro</div>
+        </div>
+        <span id="print-date"></span>
+      </div>
+
+      <div class="result-head">
+        <div>
+          <span class="eyebrow">Raport generat</span>
+          <h2>Fișa de risc &amp; acoperire a locuinței</h2>
+        </div>
+        <span id="risk-badge" class="badge b-warn">Risc mediu</span>
+      </div>
+
+      <div class="verdict-box" id="verdict-out"></div>
+
+      <div class="kpi">
+        <div>
+          <div class="muted">Scor global de risc</div>
+          <div class="val" id="score-out">—</div>
+        </div>
+        <div>
+          <div class="muted">Valoare estimată conținut</div>
+          <div class="val" id="content-out">—</div>
+        </div>
+      </div>
+
+      <h3>Diagnostic pe 4 axe</h3>
+      <div class="axes-grid" id="axes-out"></div>
+
+      <h3>Matrice acoperire orientativă vs. gap-uri</h3>
+      <div class="table-wrap">
+        <table class="coverage-table">
+          <thead>
+            <tr>
+              <th>Componentă</th>
+              <th>Status estimat</th>
+              <th>Observație</th>
+            </tr>
+          </thead>
+          <tbody id="coverage-rows"></tbody>
+        </table>
+      </div>
+
+      <h3>Top riscuri identificate</h3>
+      <ul id="risks-out" class="clean-list"></ul>
+
+      <h3>Verificări recomandate înainte de emitere / reînnoire</h3>
+      <ul id="checks-out" class="clean-list"></ul>
+
+      <div class="incident-box">
+        <div class="incident-head">
+          <h3>Ghid „Primele 30 de minute” la incident</h3>
+          <span class="muted no-print">Selectează scenariul pentru pașii imediați:</span>
+        </div>
+        <div class="incident-tabs no-print" role="tablist" aria-label="Scenarii de incident">
+          <button type="button" class="tab-btn is-active" data-incident="teava" role="tab" aria-selected="true">Țeavă spartă</button>
+          <button type="button" class="tab-btn" data-incident="vecini" role="tab" aria-selected="false">Vecini / Inundație</button>
+          <button type="button" class="tab-btn" data-incident="supratensiune" role="tab" aria-selected="false">Supratensiune</button>
+          <button type="button" class="tab-btn" data-incident="furt" role="tab" aria-selected="false">Furt / Efracție</button>
+        </div>
+        <div class="incident-panel" id="incident-panel">
+          <strong id="incident-title">Scenariu: Țeavă spartă / avarie apă</strong>
+          <ol id="incident-steps" class="incident-list"></ol>
+        </div>
+      </div>
+
+      <p class="print-only print-disclaimer">
+        Notă: Estimare orientativă generată local prin Dosarul Casei (AMVI Solution). Nu reprezintă ofertă fermă sau poliță de asigurare; consimțământul GDPR formal și emiterea polițelor se realizează în platforma Destine.
+      </p>
+
+      <div class="row no-print">
+        <button type="button" id="pdf-btn" class="btn-primary">Descarcă / Printează PDF</button>
+        <button type="button" id="toggle-lead" class="btn-secondary">Solicită estimare orientativă</button>
+      </div>
+
+      <form id="lead-form" class="hidden no-print lead-box">
+        <h3>Predare estimare (fără CNP în acest pas)</h3>
+        <p class="muted">Primești o estimare orientativă pe baza rezultatului de mai sus. Consimțământul formal de intermediere se confirmă ulterior în fluxul oficial Destine.</p>
+        <div class="grid">
+          <input id="nume" type="text" placeholder="Nume și prenume" required />
+          <input id="contact" type="text" placeholder="Email sau telefon / WhatsApp" required />
+        </div>
+        <label class="opt" style="margin-top:10px">
+          <input id="gdpr" type="checkbox" required />
+          Sunt de acord să fiu contactat pentru o estimare orientativă; consimțământul formal de intermediere îl voi confirma în fluxul oficial.
+        </label>
+        <div class="row">
+          <button type="submit" class="btn-primary">Trimite rezumatul</button>
+        </div>
+        <p id="lead-status" class="lead-status muted" role="status"></p>
+      </form>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-block no-print">
+      <div class="section-head">
+        <h2>Întrebări frecvente</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Acoperă PAD-ul daunele produse vecinilor la o inundație?</summary>
+          <p class="muted">Nu. PAD acoperă strict riscurile catastrofice prevăzute de lege în limitele legale; pentru vecini este nevoie de răspundere civilă (de obicei prin poliță facultativă).</p>
+        </details>
+        <details class="faq-item">
+          <summary>De ce îmi arată raportul un „gap” la conținut chiar dacă am poliță?</summary>
+          <p class="muted">Pentru că sumele asigurate pe bunuri mobile se actualizează rar, iar echipamentele noi (panouri, pompe de căldură, electronice) pot depăși limita inițială.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Se salvează datele mele pe server?</summary>
+          <p class="muted">În versiunea actuală, calculul și raportul rulează local în browser. Nu cerem CNP sau serii de poliță.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="wrap footer-inner">
+      <span><strong>Dosarul Casei</strong> — AMVI Solution (dosarulcasei.amvi.ro)</span>
+      <span class="muted">Fără stocare CNP • Estimare orientativă • Consimțământ formal și emitere în Destine</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
