@@ -736,3 +736,228 @@ button:focus-visible, .btn:focus-visible {
   background: var(--border);
 }
 .dot.is-active { width: 26px; background: var(--primary); }
+
+/* PAD page components */
+.pad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+.pad-type-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+.pad-type-card h3 {
+  margin-top: 0;
+  color: var(--primary);
+}
+.pad-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0.35rem 0;
+}
+.law-callout {
+  background-color: var(--primary);
+  background-image:
+    linear-gradient(90deg, rgba(16, 42, 67, 0.94) 0%, rgba(16, 42, 67, 0.86) 56%, rgba(16, 42, 67, 0.28) 100%),
+    url("assets/amenda-pad.jpeg");
+  background-size: cover;
+  background-position: center right;
+  color: #FAF8F4;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.25rem 0;
+}
+.law-callout-content {
+  max-width: 62%;
+}
+.law-callout strong {
+  color: var(--accent-soft);
+}
+@media (max-width: 720px) {
+  .law-callout {
+    background-image:
+      linear-gradient(180deg, rgba(16, 42, 67, 0.92) 0%, rgba(16, 42, 67, 0.84) 100%),
+      url("assets/amenda-pad.jpeg");
+  }
+  .law-callout-content {
+    max-width: 100%;
+  }
+}
+.policy-mockup {
+  background: var(--surface);
+  border: 2px dashed var(--primary);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.25rem 0;
+}
+.mockup-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+  gap: 0.5rem;
+}
+.mockup-badge {
+  background: var(--primary);
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+}
+.mockup-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.85rem;
+  font-size: 0.92rem;
+}
+.mockup-grid.mockup-specimen {
+  display: block;
+}
+.mockup-grid.mockup-specimen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.mockup-field {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 0.85rem;
+}
+.mockup-field span {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  margin-bottom: 0.2rem;
+}
+.mockup-footer {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+/* PAD Barometer */
+.barometer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.barometer-export-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(227, 183, 120, 0.45);
+  border: 1px solid var(--accent);
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.barometer-meta { margin: 6px 0 14px; }
+.barometer-alert {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #FEF3C7;
+  border: 1px solid var(--accent);
+  color: var(--warn);
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+}
+.barometer-controls {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.2fr) auto;
+  gap: 12px;
+  align-items: end;
+  margin-bottom: 16px;
+}
+.barometer-quick {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.currency-toggle {
+  display: inline-flex;
+  gap: 6px;
+}
+.barometer-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.barometer-kpi {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.barometer-kpi .val {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1.25;
+}
+.county-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+}
+.county-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--primary);
+  text-align: left;
+  font-weight: 600;
+}
+.county-tile:hover { border-color: var(--accent); }
+.county-tile.is-selected {
+  background: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--primary);
+}
+.county-code {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+.county-tile.is-selected .county-code { color: var(--accent-soft); }
+.county-name { font-size: 0.88rem; line-height: 1.25; }
+.county-stat { font-size: 0.78rem; color: var(--primary-hover); }
+.county-stat.is-pending { color: var(--muted); font-weight: 500; }
+.county-tile.is-selected .county-stat,
+.county-tile.is-selected .county-stat.is-pending { color: #E2E8F0; }
+
+@media (max-width: 640px) {
+  .barometer-controls { grid-template-columns: 1fr; }
+}

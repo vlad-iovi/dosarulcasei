@@ -1,0 +1,308 @@
+{
+  "exportedAt": "2026-11-30",
+  "source": "PADROM / PAID România (Harta PAD, date valabile la 30.11.2026)",
+  "eurRateReference": 4.98,
+  "counties": [
+    {
+      "code": "RO",
+      "name": "România (Total)",
+      "activePolicies": 2553588,
+      "totalHomes": 10177193,
+      "claimsRon": 102023986.67
+    },
+    {
+      "code": "B",
+      "name": "București",
+      "activePolicies": 477555,
+      "totalHomes": 1080197,
+      "claimsRon": 5616329.81
+    },
+    {
+      "code": "AB",
+      "name": "Alba",
+      "activePolicies": 35928,
+      "totalHomes": 175173,
+      "claimsRon": 2351932.57
+    },
+    {
+      "code": "AR",
+      "name": "Arad",
+      "activePolicies": 57662,
+      "totalHomes": 207791,
+      "claimsRon": 4034729.85
+    },
+    {
+      "code": "AG",
+      "name": "Argeș",
+      "activePolicies": 65508,
+      "totalHomes": 316617,
+      "claimsRon": 2111780.39
+    },
+    {
+      "code": "BC",
+      "name": "Bacău",
+      "activePolicies": 60087,
+      "totalHomes": 296873,
+      "claimsRon": 1418376.56
+    },
+    {
+      "code": "BH",
+      "name": "Bihor",
+      "activePolicies": 63437,
+      "totalHomes": 303381,
+      "claimsRon": 848273.08
+    },
+    {
+      "code": "BN",
+      "name": "Bistrița-Năsăud",
+      "activePolicies": 30101,
+      "totalHomes": 149980,
+      "claimsRon": 1909402.95
+    },
+    {
+      "code": "BT",
+      "name": "Botoșani",
+      "activePolicies": 23453,
+      "totalHomes": 200282,
+      "claimsRon": 426148.38
+    },
+    {
+      "code": "BV",
+      "name": "Brașov",
+      "activePolicies": 104864,
+      "totalHomes": 303075,
+      "claimsRon": 1239463.76
+    },
+    {
+      "code": "BR",
+      "name": "Brăila",
+      "activePolicies": 26996,
+      "totalHomes": 145218,
+      "claimsRon": 446519.45
+    },
+    {
+      "code": "BZ",
+      "name": "Buzău",
+      "activePolicies": 38728,
+      "totalHomes": 213377,
+      "claimsRon": 3706539.15
+    },
+    {
+      "code": "CS",
+      "name": "Caraș-Severin",
+      "activePolicies": 30464,
+      "totalHomes": 140517,
+      "claimsRon": 3678629.84
+    },
+    {
+      "code": "CJ",
+      "name": "Cluj",
+      "activePolicies": 111995,
+      "totalHomes": 384995,
+      "claimsRon": 2950749.9
+    },
+    {
+      "code": "CT",
+      "name": "Constanța",
+      "activePolicies": 107248,
+      "totalHomes": 341445,
+      "claimsRon": 1250848.06
+    },
+    {
+      "code": "CV",
+      "name": "Covasna",
+      "activePolicies": 21271,
+      "totalHomes": 96249,
+      "claimsRon": 1010386.08
+    },
+    {
+      "code": "CL",
+      "name": "Călărași",
+      "activePolicies": 18415,
+      "totalHomes": 136711,
+      "claimsRon": 70249.35
+    },
+    {
+      "code": "DJ",
+      "name": "Dolj",
+      "activePolicies": 60504,
+      "totalHomes": 309483,
+      "claimsRon": 2897295.66
+    },
+    {
+      "code": "DB",
+      "name": "Dâmbovița",
+      "activePolicies": 42405,
+      "totalHomes": 226401,
+      "claimsRon": 1352214.87
+    },
+    {
+      "code": "GL",
+      "name": "Galați",
+      "activePolicies": 56788,
+      "totalHomes": 240627,
+      "claimsRon": 15972290.52
+    },
+    {
+      "code": "GR",
+      "name": "Giurgiu",
+      "activePolicies": 20130,
+      "totalHomes": 128217,
+      "claimsRon": 250475.3
+    },
+    {
+      "code": "GJ",
+      "name": "Gorj",
+      "activePolicies": 26946,
+      "totalHomes": 166333,
+      "claimsRon": 13089254.53
+    },
+    {
+      "code": "HR",
+      "name": "Harghita",
+      "activePolicies": 23263,
+      "totalHomes": 151946,
+      "claimsRon": 597159.45
+    },
+    {
+      "code": "HD",
+      "name": "Hunedoara",
+      "activePolicies": 45556,
+      "totalHomes": 213577,
+      "claimsRon": 3006367.85
+    },
+    {
+      "code": "IL",
+      "name": "Ialomița",
+      "activePolicies": 18864,
+      "totalHomes": 122018,
+      "claimsRon": 150385.43
+    },
+    {
+      "code": "IS",
+      "name": "Iași",
+      "activePolicies": 90826,
+      "totalHomes": 417207,
+      "claimsRon": 565792.56
+    },
+    {
+      "code": "IF",
+      "name": "Ilfov",
+      "activePolicies": 148875,
+      "totalHomes": 312500,
+      "claimsRon": 3812731.98
+    },
+    {
+      "code": "MM",
+      "name": "Maramureș",
+      "activePolicies": 45822,
+      "totalHomes": 213324,
+      "claimsRon": 881893.99
+    },
+    {
+      "code": "MH",
+      "name": "Mehedinți",
+      "activePolicies": 21065,
+      "totalHomes": 144578,
+      "claimsRon": 1589517.84
+    },
+    {
+      "code": "MS",
+      "name": "Mureș",
+      "activePolicies": 61498,
+      "totalHomes": 255284,
+      "claimsRon": 1403831.26
+    },
+    {
+      "code": "NT",
+      "name": "Neamț",
+      "activePolicies": 39915,
+      "totalHomes": 240597,
+      "claimsRon": 1313452.65
+    },
+    {
+      "code": "OT",
+      "name": "Olt",
+      "activePolicies": 25101,
+      "totalHomes": 211823,
+      "claimsRon": 951773.41
+    },
+    {
+      "code": "PH",
+      "name": "Prahova",
+      "activePolicies": 101387,
+      "totalHomes": 354129,
+      "claimsRon": 4799063.8
+    },
+    {
+      "code": "SM",
+      "name": "Satu Mare",
+      "activePolicies": 33775,
+      "totalHomes": 158643,
+      "claimsRon": 269459.36
+    },
+    {
+      "code": "SB",
+      "name": "Sibiu",
+      "activePolicies": 62026,
+      "totalHomes": 211621,
+      "claimsRon": 2216396.26
+    },
+    {
+      "code": "SV",
+      "name": "Suceava",
+      "activePolicies": 63102,
+      "totalHomes": 306172,
+      "claimsRon": 4749357.41
+    },
+    {
+      "code": "SJ",
+      "name": "Sălaj",
+      "activePolicies": 25291,
+      "totalHomes": 109201,
+      "claimsRon": 562816.6
+    },
+    {
+      "code": "TR",
+      "name": "Teleorman",
+      "activePolicies": 22609,
+      "totalHomes": 174857,
+      "claimsRon": 316123.39
+    },
+    {
+      "code": "TM",
+      "name": "Timiș",
+      "activePolicies": 132233,
+      "totalHomes": 362183,
+      "claimsRon": 1904931.29
+    },
+    {
+      "code": "TL",
+      "name": "Tulcea",
+      "activePolicies": 20757,
+      "totalHomes": 99745,
+      "claimsRon": 130678.99
+    },
+    {
+      "code": "VS",
+      "name": "Vaslui",
+      "activePolicies": 21472,
+      "totalHomes": 186551,
+      "claimsRon": 810978.22
+    },
+    {
+      "code": "VN",
+      "name": "Vrancea",
+      "activePolicies": 32211,
+      "totalHomes": 164846,
+      "claimsRon": 2397028.71
+    },
+    {
+      "code": "VL",
+      "name": "Vâlcea",
+      "activePolicies": 37455,
+      "totalHomes": 203449,
+      "claimsRon": 2962356.16
+    }
+  ]
+}

@@ -42,6 +42,20 @@ const mpRange = document.getElementById("mp");
 const mpText = document.getElementById("mp-text");
 
 let lastReport = null;
+let bnrRate = 5.35;
+
+(async () => {
+  for (const url of ["data/cursbrn.json", "../data/cursbrn.json"]) {
+    try {
+      const res = await fetch(url, { cache: "no-store" });
+      if (res.ok) {
+        const d = await res.json();
+        if (typeof d?.rate === "number" && d.rate > 0) bnrRate = d.rate;
+        break;
+      }
+    } catch (_) {}
+  }
+})();
 
 function renderIncident(key) {
   const item = INCIDENTS[key] || INCIDENTS.teava;
@@ -64,6 +78,7 @@ document.getElementById("audit-form").addEventListener("submit", (e) => {
 
   const tip = document.getElementById("tip").value;
   const mp = Math.max(15, Math.min(1500, Number(mpText.value) || Number(mpRange.value) || 65));
+  const moneda = document.getElementById("moneda").value;
   const regim = document.getElementById("regim").value;
   const an = document.getElementById("an").value;
   const seismic = document.getElementById("seismic").value;
@@ -75,12 +90,18 @@ document.getElementById("audit-form").addEventListener("submit", (e) => {
   const senzori = document.getElementById("senzori").checked;
   const alarma = document.getElementById("alarma").checked;
 
-  // 1. Valoare estimată conținut
+  // 1. Valoare estimată conținut (EUR de bază + conversie BNR dacă e selectat RON)
   const equipEur = getEquipmentTotalEur();
-  const fotoVal = Number(document.getElementById("val-foto").value) || 0;
+  const fotoInput = Number(document.getElementById("val-foto").value) || 0;
+  const fotoEur = moneda === "RON" ? fotoInput / bnrRate : fotoInput;
   let contentEur = equipEur;
   if (centrala) contentEur += 2500;
-  if (panouri || fotoVal > 0) contentEur += fotoVal > 0 ? fotoVal : 6000;
+  if (panouri || fotoEur > 0) contentEur += fotoEur > 0 ? fotoEur : 6000;
+  contentEur = Math.round(contentEur);
+  const contentFormatted =
+    moneda === "RON"
+      ? `${Math.round(contentEur * bnrRate).toLocaleString("ro-RO")} lei`
+      : `${contentEur.toLocaleString("ro-RO")} €`;
 
   // 2. Sub-scoruri pe 4 axe (10..95, mai mare = risc mai ridicat)
   const eraMap = { vechi: 82, mediu: 58, nou: 36, foarte_nou: 20 };
@@ -144,7 +165,7 @@ document.getElementById("audit-form").addEventListener("submit", (e) => {
   }
 
   document.getElementById("score-out").textContent = `${score} / 100`;
-  document.getElementById("content-out").textContent = `${contentEur.toLocaleString("ro-RO")} €`;
+  document.getElementById("content-out").textContent = contentFormatted;
   document.getElementById("print-date").textContent = new Date().toLocaleDateString("ro-RO");
 
   // 4. Randare 4 axe
@@ -174,7 +195,7 @@ document.getElementById("audit-form").addEventListener("submit", (e) => {
     {
       comp: "Facultativă clădire & conținut",
       status: polita === "mixt" ? "Activă (de verificat)" : "Lipsă / Necunoscut",
-      note: `Valoare conținut estimată: ${contentEur.toLocaleString("ro-RO")} €.`
+      note: `Valoare conținut estimată: ${contentFormatted} (curs BNR: 1 EUR = ${bnrRate.toLocaleString("ro-RO", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} lei).`
     },
     {
       comp: "Răspundere civilă față de vecini",
@@ -215,7 +236,7 @@ document.getElementById("audit-form").addEventListener("submit", (e) => {
   resultEl.classList.remove("hidden");
   resultEl.scrollIntoView({ behavior: "smooth", block: "start" });
 
-  lastReport = { tip, mp, equipEur, regim, an, seismic, polita, contentEur, score, axes, risks };
+  lastReport = { tip, mp, moneda, bnrRate, equipEur, regim, an, seismic, polita, contentEur, score, axes, risks };
 });
 
 document.getElementById("pdf-btn").addEventListener("click", () => window.print());
