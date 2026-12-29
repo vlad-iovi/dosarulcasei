@@ -6,6 +6,10 @@
   <title>Polița PAD — Ce acoperă, obligația legală, amenzi și diferențe față de facultativă | Dosarul Casei</title>
   <meta name="description" content="Ghid complet despre asigurarea obligatorie PAD (Legea nr. 260/2008): tipuri A și B, prețuri și sume asigurate, amenzi între 100 și 500 lei, comparație PAD vs. facultativă și exemplu vizual." />
   <link rel="canonical" href="https://dosarulcasei.amvi.ro/polite/pad.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:image" content="https://dosarulcasei.amvi.ro/assets/casa-1.jpeg" />
+  <meta property="og:image:alt" content="Polița PAD — Asigurarea obligatorie a locuinței" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="../assets/logo.png" />
   <link rel="apple-touch-icon" href="../assets/logo.png" />
   <link rel="stylesheet" href="../styles.css" />
@@ -370,7 +374,7 @@
           lastErr = err;
         }
         try {
-          bnrRateData = await fetchJson(["../data/cursbrn.json", "../../data/cursbrn.json"]);
+          bnrRateData = await fetchJson(["../data/cursbnr.json", "../../data/cursbnr.json", "../data/cursbrn.json", "../../data/cursbrn.json"]);
         } catch (_) {
           bnrRateData = null;
         }

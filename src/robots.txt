@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dosarulcasei.amvi.ro/sitemap.xml

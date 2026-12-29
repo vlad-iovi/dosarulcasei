@@ -45,7 +45,7 @@ let lastReport = null;
 let bnrRate = 5.35;
 
 (async () => {
-  for (const url of ["data/cursbrn.json", "../data/cursbrn.json"]) {
+  for (const url of ["data/cursbnr.json", "../data/cursbnr.json", "data/cursbrn.json", "../data/cursbrn.json"]) {
     try {
       const res = await fetch(url, { cache: "no-store" });
       if (res.ok) {
@@ -77,7 +77,7 @@ document.getElementById("audit-form").addEventListener("submit", (e) => {
   e.preventDefault();
 
   const tip = document.getElementById("tip").value;
-  const mp = Math.max(15, Math.min(1500, Number(mpText.value) || Number(mpRange.value) || 65));
+  const mp = Math.max(1, Math.min(500, Math.round(Number(mpText.value) || Number(mpRange.value) || 65)));
   const moneda = document.getElementById("moneda").value;
   const regim = document.getElementById("regim").value;
   const an = document.getElementById("an").value;
@@ -261,14 +261,33 @@ document.getElementById("lead-form").addEventListener("submit", (e) => {
   statusEl.classList.add("is-sent");
 });
 
-function syncMp(val) {
-  const n = Math.max(15, Math.min(1500, Number(val) || 65));
+function syncFromRange() {
+  const n = Math.max(1, Math.min(500, Math.round(Number(mpRange.value) || 65)));
   mpVal.textContent = String(n);
   mpText.value = String(n);
-  if (n <= 400) mpRange.value = String(n);
 }
-mpRange.addEventListener("input", () => syncMp(mpRange.value));
-mpText.addEventListener("input", () => syncMp(mpText.value));
+
+function syncFromText(commit) {
+  const raw = mpText.value.trim();
+  if (raw === "") {
+    if (!commit) return;
+    mpText.value = "65";
+    mpVal.textContent = "65";
+    mpRange.value = "65";
+    return;
+  }
+  const parsed = Number(raw);
+  if (!Number.isFinite(parsed)) return;
+  const clamped = Math.max(1, Math.min(500, Math.round(parsed)));
+  if (commit) mpText.value = String(clamped);
+  mpVal.textContent = String(clamped);
+  mpRange.value = String(clamped);
+}
+
+mpRange.addEventListener("input", syncFromRange);
+mpText.addEventListener("input", () => syncFromText(false));
+mpText.addEventListener("change", () => syncFromText(true));
+mpText.addEventListener("blur", () => syncFromText(true));
 
 // Tooltip "i"
 const popover = document.getElementById("tip-popover");

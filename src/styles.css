@@ -23,6 +23,7 @@ body {
   background: var(--bg);
   color: var(--text-body);
   line-height: 1.55;
+  overflow-x: clip;
 }
 
 .wrap { max-width: 920px; margin: 0 auto; padding: 0 18px; }
@@ -791,6 +792,35 @@ button:focus-visible, .btn:focus-visible {
     max-width: 100%;
   }
 }
+.law-callout--exclusions {
+  background-color: #EFE9DC;
+  background-image:
+    linear-gradient(90deg, rgba(16, 42, 67, 0.97) 0%, rgba(16, 42, 67, 0.92) 52%, rgba(16, 42, 67, 0) 66%),
+    url("assets/excluderi-polite.jpeg");
+  background-size: 100% 100%, contain;
+  background-position: left center, right center;
+  background-repeat: no-repeat;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+}
+.law-callout--exclusions .law-callout-content {
+  max-width: 54%;
+}
+@media (max-width: 720px) {
+  .law-callout--exclusions {
+    background-color: var(--primary);
+    background-image:
+      linear-gradient(180deg, rgba(16, 42, 67, 0.92) 0%, rgba(16, 42, 67, 0.84) 100%),
+      url("assets/excluderi-polite.jpeg");
+    background-size: cover;
+    background-position: center right;
+    min-height: 0;
+  }
+  .law-callout--exclusions .law-callout-content {
+    max-width: 100%;
+  }
+}
 .policy-mockup {
   background: var(--surface);
   border: 2px dashed var(--primary);
@@ -960,4 +990,17 @@ button:focus-visible, .btn:focus-visible {
 
 @media (max-width: 640px) {
   .barometer-controls { grid-template-columns: 1fr; }
+  .banner-overlay { padding: 24px 16px; }
+  .hero-meta-wrap { padding: 0 14px; }
+  .btn,
+  button:not(.info-btn):not(.dot) {
+    min-height: 44px;
+  }
+  .carousel-btn {
+    width: 44px;
+    height: 44px;
+  }
+  .nav-links {
+    gap: 10px 14px;
+  }
 }

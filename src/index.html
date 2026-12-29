@@ -15,6 +15,9 @@
   <meta property="og:title" content="Dosarul Casei — Raport de Risc &amp; Acoperire pentru Locuință" />
   <meta property="og:description" content="Audit pe 4 dimensiuni, estimare conținut, comparație PAD vs. facultativă și raport PDF printabil." />
   <meta property="og:url" content="https://dosarulcasei.amvi.ro/" />
+  <meta property="og:image" content="https://dosarulcasei.amvi.ro/assets/slide-locuinta.jpg" />
+  <meta property="og:image:alt" content="Dosarul Casei — Raport de expunere și audit pentru locuință" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Structured Data (SEO) -->
   <script type="application/ld+json">
@@ -89,7 +92,7 @@
         <div class="carousel-track" id="hero-track">
           <!-- Slide 1: Locuință -->
           <article class="slide banner-slide hero-banner-slide">
-            <img src="assets/slide-locuinta.jpg" alt="Locuință modernă și confortabilă protejată prin Dosarul Casei" />
+            <img src="assets/slide-locuinta.jpg" alt="Locuință modernă și confortabilă protejată prin Dosarul Casei" fetchpriority="high" decoding="async" />
             <div class="banner-overlay banner-overlay-grid">
               <div>
                 <span class="eyebrow">Raport de expunere pentru imobile</span>
@@ -120,7 +123,7 @@
               <h2>Țeavă spartă, vecini inundați sau supratensiune?</h2>
               <p>Vezi ce se întâmplă în primele 30 de minute și ce clauze lipsesc de obicei din polița de bază.</p>
               <div class="row">
-                <a href="polite/raspundere-civila.html" class="btn btn-cta">Testează riscul RC &amp; vecini</a>
+                <a href="polite/raspundere-civila.html#simulator-rc" class="btn btn-cta">Testează riscul RC &amp; vecini</a>
                 <a href="#audit-card" class="btn btn-outline">Deschide auditul</a>
               </div>
             </div>
@@ -167,7 +170,7 @@
         </div>
 
         <p class="disclaimer">
-          <strong>Notă de transparență:</strong> Simulările sunt exclusiv orientative (fără CNP sau date medicale/financiare sensibile aici). Consimțământul GDPR formal și emiterea polițelor vor fi generate daca alegi sa accesezi polița.
+          <strong>Notă de transparență:</strong> Simulările sunt exclusiv orientative (fără CNP sau date medicale/financiare sensibile aici). Consimțământul GDPR formal și emiterea polițelor vor fi generate doar dacă alegi să accesezi polița.
         </p>
       </div>
     </div>
@@ -314,12 +317,12 @@
               <label for="mp">Suprafață utilă</label>
               <div class="mp-sync">
                 <span class="range-pill"><strong id="mp-val">65</strong> mp</span>
-                <input id="mp-text" type="number" min="15" max="1500" step="1" value="65" aria-label="Suprafață utilă în metri pătrați" />
+                <input id="mp-text" type="number" min="1" max="500" step="1" value="65" aria-label="Suprafață utilă în metri pătrați" />
               </div>
             </div>
-            <input id="mp" type="range" min="15" max="400" value="65" />
+            <input id="mp" type="range" min="1" max="500" value="65" />
             <div class="range-scale muted">
-              <span>15 mp</span><span>200 mp</span><span>400+ mp</span>
+              <span>1 mp</span><span>250 mp</span><span>500 mp</span>
             </div>
           </div>
         </fieldset>
